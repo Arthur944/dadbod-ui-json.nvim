@@ -20,7 +20,7 @@ The raw `dbout` buffer stays unchanged, so this avoids fighting `vim-dadbod-ui` 
 
 ```lua
 {
-  dir = "~/nvim/dadbod-ui-json.nvim",
+  "Arthur944/dadbod-ui-json.nvim",
   main = "dadbod_ui_json",
   dependencies = {
     "tpope/vim-dadbod",
@@ -32,20 +32,6 @@ The raw `dbout` buffer stays unchanged, so this avoids fighting `vim-dadbod-ui` 
 }
 ```
 
-### packer.nvim
-
-```lua
-use {
-  "~/nvim/dadbod-ui-json.nvim",
-  requires = {
-    "tpope/vim-dadbod",
-    "kristijanhusak/vim-dadbod-ui",
-  },
-  config = function()
-    require("dadbod_ui_json").setup()
-  end,
-}
-```
 
 ## Setup
 
